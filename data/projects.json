@@ -1,0 +1,238 @@
+{
+  "projects": [
+    {
+      "slug": "bmo-motion-designer",
+      "title": "Motion Designer",
+      "role": "Lead Motion Designer",
+      "client": "BMO (Bank of Montreal)",
+      "year": "2022—2023",
+      "description": "Dynamic visual systems for a $1.5T Financial Institution.",
+      "category": "Banking & FinTech",
+      "isHighContrast": true,
+      "sections": [
+        {
+          "type": "intro",
+          "content": "BMO is the 8th largest bank in North America. My mandate was to lead the modernization of their digital motion systems—creating a visual language that bridges complex financial data and consumer confidence."
+        },
+        {
+          "type": "video",
+          "videoId": "768134762",
+          "videoType": "vimeo",
+          "layout": "full"
+        },
+        {
+          "type": "text",
+          "content": "Under strict NDA, I focused on high-scale information density management and regulatory visual clarity through motion. The strategic challenge was singular: How do you create clarity at a scale of 12 million customers?"
+        },
+        {
+          "type": "image",
+          "src": [
+            "/projects/scraped/Archive__5a4346.jpg",
+            "/projects/scraped/Archive__7ec454.jpg"
+          ],
+          "layout": "grid",
+          "caption": "Information density and trust layers exploration."
+        }
+      ]
+    },
+    {
+      "slug": "wealthsimple",
+      "title": "Wealthsimple",
+      "role": "Editorial Art Director",
+      "client": "Wealthsimple",
+      "year": "2020—2023",
+      "description": "Demystifying The Human Side of Money.",
+      "category": "Design",
+      "isHighContrast": true,
+      "sections": [
+        {
+          "type": "intro",
+          "content": "Wealthsimple is a Canadian FinTech company with 3 million clients and $84 Billion in assets under management. Wealthsimple Magazine is for people who care about more than money."
+        },
+        {
+          "type": "image",
+          "src": [
+            "/projects/scraped/_wealthsimple_is_a_canadian_fintech_comp_bdd7fc.jpg"
+          ],
+          "layout": "full"
+        },
+        {
+          "type": "text",
+          "content": "The goals of the magazine's design was to elevate our high-quality content and make the stories the hero. We also wanted the Magazine to be a clean and calm environment to be in."
+        },
+        {
+          "type": "image",
+          "src": [
+            "/projects/scraped/_tldr_is_canada_s_largest_money_newslett_65e917.jpg"
+          ],
+          "layout": "contained"
+        }
+      ]
+    },
+    {
+      "slug": "weight-watchers",
+      "title": "WeightWatchers",
+      "role": "Strategist & Designer",
+      "client": "WeightWatchers",
+      "year": "2023",
+      "description": "Reframing the Client Brief.",
+      "category": "Design",
+      "sections": [
+        {
+          "type": "intro",
+          "content": "How does one take a generic creative brief from a client and translate it into something useful internally? On this project, we reframed the WW frozen food line to resonate with a more tactical, intentional male demographic."
+        },
+        {
+          "type": "image",
+          "src": [
+            "/projects/scraped/ww_men_frozen_food_v2_4_gif_defd94.gif"
+          ],
+          "layout": "split"
+        },
+        {
+          "type": "text",
+          "content": "We identified that professional men look for 'Tools to Fuel Your Purpose.' The packaging redesign focused on utilitarian quality and MRE-inspired aesthetics."
+        },
+        {
+          "type": "image",
+          "src": [
+            "/projects/scraped/ww_men___image_001_jpeg_8160fc.jpg"
+          ],
+          "layout": "contained"
+        }
+      ]
+    },
+    {
+      "slug": "canada-goose",
+      "title": "Canada Goose",
+      "role": "Motion Designer",
+      "client": "Canada Goose",
+      "year": "2022",
+      "description": "Keeping the Planet Cold.",
+      "category": "Motion",
+      "sections": [
+        {
+          "type": "intro",
+          "content": "Canada Goose asked me to animate titles for their CSR campaign 'Keeping the Planet Cold.' I explored the iPad Pro's drawing and motion tools to design a custom draw-in lettering workflow."
+        },
+        {
+          "type": "image",
+          "src": [
+            "/projects/scraped/Ben_Weeks_Art_D_2fb80c.gif"
+          ],
+          "layout": "full"
+        },
+        {
+          "type": "text",
+          "content": "Each letter was uniquely animated to give a handcrafted, organic feel. We created a range of high-impact videos for global social formats."
+        },
+        {
+          "type": "image",
+          "src": [
+            "/projects/scraped/Motion_Process__1b3d19.jpg"
+          ],
+          "layout": "contained"
+        }
+      ]
+    },
+    {
+      "slug": "saas-learning-platform",
+      "title": "Flint Learning Solutions",
+      "role": "Founding 0→1 Product Designer",
+      "client": "Flint",
+      "year": "2023",
+      "description": "From business ambition to a usable MVP.",
+      "category": "Design",
+      "sections": [
+        {
+          "type": "intro",
+          "content": "As founding designer, I transformed ambiguous business requirements into a tangible MVP used by Fortune 500 companies."
+        },
+        {
+          "type": "image",
+          "src": [
+            "/projects/scraped/6400x4400_ipad_pro_01_flint_1_jpg_32ba95.jpg"
+          ],
+          "layout": "full"
+        },
+        {
+          "type": "text",
+          "content": "The MVP enabled business traction with clients like Honda, Scotiabank, and RBC, unlocking core features like LMS integration and personalized machine learning paths."
+        },
+        {
+          "type": "image",
+          "src": [
+            "/projects/scraped/6400x4400_ipad_pro_01_flint_4_jpg_32333d.jpg",
+            "/projects/scraped/6400x4400_ipad_pro_01_flint_5_jpg_92b1e6.jpg"
+          ],
+          "layout": "grid"
+        }
+      ]
+    }
+  ],
+  "illustrations": [
+    {
+      "id": "ill-1",
+      "src": "/projects/scraped/bloomberg_businessweek_adbad6.jpg",
+      "title": "Bloomberg BusinessWeek",
+      "isHighContrast": true
+    },
+    {
+      "id": "ill-2",
+      "src": "/projects/scraped/animated_map_of_td_bank_locations_7dbe04.gif",
+      "title": "TD Bank Motion",
+      "isHighContrast": true
+    },
+    {
+      "id": "ill-3",
+      "src": "/projects/scraped/the_walrus_94b515.jpg",
+      "title": "The Walrus Magazine",
+      "isHighContrast": true
+    },
+    {
+      "id": "ill-4",
+      "src": "/projects/scraped/the_arrow___aarp_a83de6.jpg",
+      "title": "The Arrow (AARP)"
+    },
+    {
+      "id": "ill-5",
+      "src": "/projects/scraped/_university_of_waterloo_magazine__spring_494322.jpg",
+      "title": "Waterloo Magazine",
+      "isHighContrast": true
+    },
+    {
+      "id": "ill-6",
+      "src": "/projects/scraped/mozilla___lettering___screen_shot_2017_0_1b99cc.png",
+      "title": "Mozilla Lettering",
+      "isHighContrast": true
+    },
+    {
+      "id": "ill-7",
+      "src": "/projects/scraped/ChalkMurals__def04e.jpg",
+      "title": "Chalk Mural"
+    },
+    {
+      "id": "ill-8",
+      "src": "/projects/scraped/Canadian_Colloq_eb1859.jpg",
+      "title": "Canadian Colloquialisms"
+    },
+    {
+      "id": "ill-9",
+      "src": "/projects/scraped/_photos_and_design_by__tung____472b2e.jpg",
+      "title": "Tung Stationery",
+      "isHighContrast": true
+    },
+    {
+      "id": "ill-11",
+      "src": "/projects/scraped/PEN_Canada_Annu_b2883b.jpg",
+      "title": "PEN Canada",
+      "isHighContrast": true
+    },
+    {
+      "id": "ill-12",
+      "src": "/projects/scraped/wilfred_laurier_university_campus_magazi_70030a.png",
+      "title": "Wilfred Laurier University",
+      "isHighContrast": true
+    }
+  ]
+}
